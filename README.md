@@ -12,7 +12,7 @@ A small, free, **read-only** [MCP](https://modelcontextprotocol.io) server for C
 Claude Code:
 
 ```bash
-claude mcp add hostwares-devtools -- npx -y hostwares-devtools-mcp
+claude mcp add hostwares-devtools -- npx -y github:Hostwares/hostwares-devtools-mcp
 ```
 
 Claude Desktop, Cursor, Windsurf, VS Code (`mcpServers` config):
@@ -20,12 +20,12 @@ Claude Desktop, Cursor, Windsurf, VS Code (`mcpServers` config):
 ```json
 {
   "mcpServers": {
-    "hostwares-devtools": { "command": "npx", "args": ["-y", "hostwares-devtools-mcp"] }
+    "hostwares-devtools": { "command": "npx", "args": ["-y", "github:Hostwares/hostwares-devtools-mcp"] }
   }
 }
 ```
 
-Requires Node.js 20 or newer.
+Requires Node.js 20 or newer. npx installs it straight from this repository; there is no separate build step.
 
 ## Try it
 
@@ -44,7 +44,7 @@ Requires Node.js 20 or newer.
 - **One fixed host.** The server only talks to `https://hostwares.com` over HTTPS. Redirects are refused, every request has a timeout, and answers over 1 MB are rejected. No setting or environment variable can point it at another host.
 - **Your machine stays private.** The scanner accepts only public domain names. Refused: `localhost`, IP addresses, private network names (`.local`, `.internal`, `.lan` and similar), non-standard ports, and URLs with embedded usernames or passwords. The scan itself runs on Hostwares' servers, never on your machine.
 - **No secrets.** There are no API keys, tokens or telemetry in this package.
-- **Small and auditable.** About 200 lines of plain JavaScript with no build step. Two runtime dependencies (`@modelcontextprotocol/sdk`, `zod`) at exact versions. Releases are published from GitHub Actions with npm provenance.
+- **Small and auditable.** About 200 lines of plain JavaScript with no build step. Two runtime dependencies (`@modelcontextprotocol/sdk`, `zod`) at exact versions, locked in `package-lock.json`.
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
