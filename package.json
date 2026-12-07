@@ -3,17 +3,43 @@
   "version": "0.1.0",
   "description": "Free, read-only MCP server: check a website for exposed API keys and look up current Hostwares hosting, database and Supabase prices. No account or API key needed.",
   "type": "module",
-  "bin": { "hostwares-devtools-mcp": "src/index.js" },
+  "bin": {
+    "hostwares-devtools-mcp": "src/index.js"
+  },
   "main": "src/index.js",
-  "files": ["src", "README.md", "LICENSE", "SECURITY.md"],
-  "engines": { "node": ">=20" },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "node --test test/",
     "audit": "npm audit --omit=dev --audit-level=moderate"
   },
-  "keywords": ["mcp", "model-context-protocol", "api-key-scanner", "secret-scanning", "security", "hosting", "supabase", "database", "claude", "cursor"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "api-key-scanner",
+    "secret-scanning",
+    "security",
+    "hosting",
+    "supabase",
+    "database",
+    "claude",
+    "cursor"
+  ],
   "homepage": "https://hostwares.com/tools/api-key-scanner",
-  "bugs": { "email": "support@hostwares.com" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hostwares/hostwares-devtools-mcp.git"
+  },
+  "bugs": {
+    "email": "support@hostwares.com"
+  },
   "license": "MIT",
   "author": "Hostwares LLC",
   "dependencies": {
